@@ -1,56 +1,60 @@
-# Sistema de Gestão de Tarefa
+# Sistema de Gestão de Lembretes
 
-**PAP 2027 – TGPSI, Escola Secundária de Vergílio Ferreira**
-Aluno: Evandro Miguel· Turma 12.o 13.a · N.o 8
+**PAP 2027 – TGPSI, Escola Secundária de Vergílio Ferreira**  
+Aluno: Evandro Miguel · Turma 12.º 13.ª · N.º 8  
 Professor orientador: Jorge Silva
 
 ## Descrição
-O projeto consiste no desenvolvimento de um site de gestão de tarefas, direcionado principalmente para estudantes. Tem como objetivo ajudar os estudantes a organizar os trabalhos escolares, os prazos de entrega e as atividades do dia a dia. O site permitirá criar uma conta, iniciar sessão e gerir tarefas, podendo criar, editar, apagar e marcar tarefas como concluídas. Pretende resolver a dificuldade de organização e ajudar a evitar esquecimentos de trabalhos e datas de entrega. Cada tarefa terá um título, uma descrição, uma data limite e uma prioridade.
+
+O projeto consiste no desenvolvimento de um site de gestão de lembretes, direcionado principalmente para estudantes. Tem como objetivo ajudar a organizar trabalhos escolares, datas importantes e atividades do dia a dia, para reduzir a possibilidade de esquecer um prazo ou compromisso.
+
+O site permitirá criar uma conta, iniciar sessão e gerir lembretes. Cada lembrete terá um título, uma descrição, uma data e uma hora. O utilizador poderá consultar os seus lembretes e apagar os que já não forem necessários.
+
+O site guardará os lembretes para que o utilizador possa voltar a consultá-los. Nesta versão, não serão enviadas notificações automáticas.
 
 ## Objetivos
-* Desenvolver um site simples e fácil de utilizar para a gestão de tarefas.
-* Permitir que os estudantes organizem, acompanhem e controlem as suas tarefas e respetivos prazos.
-* Aplicar conhecimentos de HTML, CSS, JavaScript, PHP e MySQL no desenvolvimento do projeto.
 
-  ## Funcionalidades
+- Desenvolver um site simples e fácil de utilizar para a gestão de lembretes.
+- Permitir que os estudantes registem e consultem datas importantes.
+- Aplicar conhecimentos de HTML, CSS, JavaScript, PHP e MySQL no desenvolvimento do projeto.
 
-* [ ] Criar conta e iniciar sessão.
-* [ ] Criar, editar e apagar tarefas.
-* [ ] Marcar tarefas como concluídas e consultar a lista de tarefas.
+## Funcionalidades
 
-### Extras (se houver tempo)
+- [ ] Criar conta e iniciar sessão.
+- [ ] Criar um lembrete com título, descrição, data e hora.
+- [ ] Consultar a lista de lembretes.
+- [ ] Apagar um lembrete.
 
-* [ ] Filtrar tarefas por prioridade (baixa, média ou alta).
-* [ ] Identificar tarefas com o prazo ultrapassado.
+### Extras, se houver tempo
+
+- [ ] Editar um lembrete.
+- [ ] Identificar lembretes cuja data já passou.
 
 ## Tecnologias
 
-## Tecnologias
+| Camada | Tecnologia |
+|---|---|
+| Interface | HTML, CSS, JavaScript |
+| Servidor | PHP |
+| Base de dados | MySQL |
+| Outras ferramentas | Visual Studio Code e GitHub |
 
-| Camada        | Tecnologia                  |
-| ------------- | --------------------------- |
-| Interface     | HTML, CSS, JavaScript       |
-| Servidor      | PHP                         |
-| Base de dados | MySQL                       |
-| Outras        | Visual Studio Code e GitHub |
+## Base de dados: tabelas previstas
 
-## Base de dados (tabelas previstas)
+- **Utilizadores:** id_utilizador, nome, email e palavra-passe.
+- **Lembretes:** id_lembrete, título, descrição, data, hora e id_utilizador.
 
-* **Utilizadores:** id_utilizador, nome, email e palavra-passe.
-* **Tarefas:** id_tarefa, título, descrição, data limite, prioridade e estado.
-* **Categorias:** id_categoria e nome_categoria.
+Cada lembrete ficará associado ao utilizador que o criou.
 
 ## Planeamento
 
 | Fase | Período | Estado |
-| --- | --- | --- |
-| Análise e modelação da base de dados | nov | Por fazer |
-| Desenvolvimento do núcleo mínimo | dez – mar | Por fazer |
-| Testes e correções | abr | Por fazer |
-| Relatório e apresentação | mai – jun | Por fazer |
+|---|---|---|
+| Análise e modelação inicial da base de dados | Novembro | Por fazer |
+| Desenvolvimento das funcionalidades principais | Dezembro – março | Por fazer |
+| Testes e correções | Abril | Por fazer |
+| Relatório e apresentação | Maio – junho | Por fazer |
 
 ## Registo de progresso
 
-* 30/10/2026 – Definição do projeto, criação do repositório no GitHub e preparação do anteprojeto.
-
-
+- 30/10/2026 – Definição inicial do projeto, criação do repositório no GitHub e preparação do anteprojeto.
